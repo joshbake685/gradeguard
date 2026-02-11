@@ -1,0 +1,9 @@
+# Ignore Python compiled files
+*.pyc
+__pycache__/
+.idea/
+*.json
+ChatGPT_test.py
+venv/
+API_Samples/
+Google_Calendar_API_Test/
